@@ -174,7 +174,7 @@ if ($missingFiles.Count -eq 0) {
     Write-Host ""
     Write-Host "📋 Next Steps:" -ForegroundColor Yellow
     Write-Host "1. Create GitHub repository (see GITHUB_SETUP_GUIDE.md)" -ForegroundColor White
-    Write-Host "2. Add remote origin: git remote add origin <repository-url>" -ForegroundColor White
+    Write-Host "2. Add remote origin: git remote add origin [repository-url]" -ForegroundColor White
     Write-Host "3. Push to GitHub: git push -u origin main" -ForegroundColor White
     Write-Host "4. Verify upload and configure repository settings" -ForegroundColor White
 } else {
