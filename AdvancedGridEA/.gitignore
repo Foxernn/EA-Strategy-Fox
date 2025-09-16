@@ -1,0 +1,67 @@
+# MQL5 compiled files
+*.ex5
+*.ex4
+
+# MetaEditor temporary files
+*.tmp
+*.bak
+*~
+
+# Log files
+*.log
+Logs/
+Data/Logs/
+
+# Cache and temporary files
+Cache/
+*.cache
+Temp/
+
+# Test results
+Tests/Reports/
+TestResults/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build artifacts
+Build/Output/
+Releases/Temp/
+
+# Configuration files with sensitive data
+Config/Production/live.ini
+Config/Production/api_keys.ini
+
+# Large data files
+*.csv
+*.json
+Data/HistoricalData/
+Data/Exports/
+
+# Backup files
+*.backup
+Backups/
+
+# Node modules (if any JS tools are used)
+node_modules/
+
+# Python cache (if any Python tools are used)
+__pycache__/
+*.pyc
+*.pyo
+
+# Documentation build files
+Documentation/build/
+Documentation/_build/

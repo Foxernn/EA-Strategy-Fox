@@ -1,0 +1,137 @@
+# Expert Advisor / MQL Project .gitignore
+# ==========================================
+
+# Compiled Expert Advisors and Indicators
+*.ex4
+*.ex5
+
+# MetaTrader temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# MetaTrader log files
+*.log
+Logs/
+logs/
+
+# MetaTrader cache and temporary data
+*.cache
+MQL4/Experts/Advisors/*.ex4
+MQL5/Experts/Advisors/*.ex5
+MQL4/Indicators/*.ex4
+MQL5/Indicators/*.ex5
+
+# System and OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Windows specific
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Temporary and backup files
+*~
+*.orig
+*.rej
+*.bak
+*.tmp
+*.temp
+
+# Build and compilation artifacts
+build/
+dist/
+*.o
+*.obj
+*.exe
+*.dll
+
+# Configuration files with sensitive data (uncomment if needed)
+# *.set
+# config/*.ini
+
+# Test results and reports
+test-results/
+coverage/
+*.coverage
+*.lcov
+
+# Documentation build artifacts
+docs/_build/
+docs/build/
+
+# Package manager files
+node_modules/
+*.lock
+
+# Environment and local configuration
+.env
+.env.local
+.env.*.local
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Python cache (if using Python tools)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Keep important project files
+!*.mq4
+!*.mq5
+!*.mqh
+!*.set
+!README.md
+!*.md
+!LICENSE
+!CHANGELOG*
+!docs/
+!Documentation/
+!examples/
+!Examples/
+!tests/
+!Tests/
+
+# Keep configuration templates but ignore local configs
+!config/templates/
+config/local/
+config/*.local.*
+
+# Keep source code and includes
+!Source/
+!Include/
+!Experts/
+!Indicators/
+!Scripts/
+!Libraries/
+
+# Handle AdvancedGridEA as regular directory (not submodule)
+!AdvancedGridEA/
+AdvancedGridEA/.git/
