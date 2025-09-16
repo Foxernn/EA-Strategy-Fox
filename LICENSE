@@ -1,0 +1,127 @@
+MIT License
+
+Copyright (c) 2025 EA Strategy Fox Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+ADDITIONAL TRADING DISCLAIMER:
+
+This software is an Expert Advisor (EA) for automated trading in financial markets.
+Trading foreign exchange (Forex), contracts for difference (CFDs), and other
+financial instruments involves substantial risk of loss and may not be suitable
+for all investors. The high degree of leverage can work against you as well as
+for you.
+
+IMPORTANT RISK FACTORS:
+
+1. MARKET RISK: Currency values and financial instrument prices can fluctuate
+   rapidly and unpredictably, potentially resulting in substantial losses.
+
+2. LEVERAGE RISK: High leverage amplifies both potential profits and losses.
+   Small market movements can result in proportionally larger account impacts.
+
+3. SYSTEM RISK: Automated trading systems can malfunction due to software bugs,
+   hardware failures, or connectivity issues, potentially resulting in
+   unintended trades or missed opportunities.
+
+4. CONNECTIVITY RISK: Internet connection failures, platform outages, or
+   broker system issues can impact the EA's ability to execute trades or
+   manage positions properly.
+
+5. BACKTESTING LIMITATIONS: Past performance, including backtesting results,
+   does not guarantee future performance. Market conditions change, and
+   strategies that worked historically may not work in the future.
+
+6. PARAMETER RISK: Incorrect parameter settings or optimization can lead to
+   poor performance or excessive risk-taking.
+
+RECOMMENDATIONS:
+
+- Always test the EA thoroughly on demo accounts before using real money
+- Never risk more capital than you can afford to lose
+- Understand all EA parameters and risk settings before live trading
+- Monitor the EA's performance regularly and be prepared to intervene
+- Maintain adequate account balance for proper risk management
+- Use appropriate position sizing relative to your account size
+- Keep the EA and MetaTrader platform updated
+- Ensure stable internet connectivity and consider using a VPS
+- Have emergency procedures in place for system failures
+
+EDUCATIONAL PURPOSE:
+
+This EA is provided primarily for educational and research purposes. Users
+should thoroughly understand the trading strategies implemented and the
+associated risks before using the software for live trading.
+
+NO FINANCIAL ADVICE:
+
+This software does not constitute financial advice. Users are solely
+responsible for their trading decisions and should consult with qualified
+financial advisors before making investment decisions.
+
+BROKER COMPATIBILITY:
+
+The EA's performance may vary significantly depending on the broker used,
+including factors such as spreads, execution speed, slippage, and available
+trading instruments. Users should ensure their broker is compatible with
+the EA's requirements.
+
+REGULATORY COMPLIANCE:
+
+Users are responsible for ensuring their use of this EA complies with all
+applicable local, national, and international laws and regulations regarding
+automated trading and financial markets.
+
+SUPPORT LIMITATIONS:
+
+While the developers strive to provide quality software and documentation,
+support is provided on a best-effort basis. The developers are not
+responsible for trading losses, missed opportunities, or any other damages
+resulting from the use of this software.
+
+By using this software, you acknowledge that you have read, understood, and
+agree to these terms and conditions, including all risk disclosures and
+disclaimers.
+
+MODIFICATION AND DISTRIBUTION:
+
+Users are free to modify and distribute this software under the terms of the
+MIT License, but must include this complete license text, including all
+trading disclaimers and risk disclosures, in any copies or substantial
+portions of the software.
+
+THIRD-PARTY COMPONENTS:
+
+This software may include or reference third-party components or libraries.
+Users are responsible for complying with the licenses and terms of any
+third-party components used.
+
+VERSION INFORMATION:
+
+This license applies to EA Strategy Fox version 2.0.0 and all subsequent
+versions unless explicitly superseded by a new license agreement.
+
+For the most current version of this license and additional information,
+please visit the official project repository.
+
+---
+
+EA Strategy Fox Team
+Professional Trading Solutions for the Modern Trader
+https://github.com/yourusername/EA-Strategy-Fox
